@@ -1,1 +1,13 @@
+<< This file is to calculate the average golf score of 5 players over 3 days at the butt savage golf tournament. >>
 
+#include <iostream>
+using namespace std;
+
+int main() {
+  const int players = 5;
+  const int days = 3;
+  double totalsum  = 0;
+
+
+  for (int p = 1; <= players; p++) {
+        double score;
